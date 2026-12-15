@@ -1,0 +1,2 @@
+-keepattributes Signature,InnerClasses,EnclosingMethod,Record
+-keep class ru.mirea.surveys.android.model.** { *; }

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Система опросов</string>
+    <string name="login">Войти</string>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="import_csv">Импорт CSV</string>
+    <string name="export_csv">Экспорт CSV</string>
+    <string name="bulk_count">Массовые (%1$d)</string>
+    <string name="surveys_found">Найдено: %1$d</string>
+    <string name="surveys_empty">Опросы не найдены</string>
+    <string name="survey_row">%1$s  ·  %2$s</string>
+    <string name="survey_row_archived">%1$s  ·  %2$s  ·  Архив</string>
+</resources>

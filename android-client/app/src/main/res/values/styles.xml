@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Surveys" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#126057</item>
+        <item name="colorPrimaryVariant">#0A4A43</item>
+        <item name="colorSecondary">#A55C36</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
